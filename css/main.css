@@ -2166,6 +2166,7 @@ body.has-threshold.is-scrolled .site-header .nav-toggle__bar { background: var(-
 }
 @media (min-width: 820px) {
   .follow-grid { grid-template-columns: repeat(3, 1fr); gap: var(--s-lg); }
+  .follow-grid--four { grid-template-columns: repeat(2, 1fr); }
 }
 .follow-block {
   display: flex;
