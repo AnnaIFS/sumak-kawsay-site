@@ -1,59 +1,104 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Grazie · Gracias · Thank you | Sumak Kawsay</title>
-  <meta name="description" content="Your subscription to the Sumak Kawsay mailing list is confirmed." />
-  <meta name="robots" content="noindex" />
-  <link rel="canonical" href="https://sumakawsay.org/welcome/" />
-
-  <link rel="icon" type="image/png" href="/assets/favicon.png" />
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-  <meta name="theme-color" content="#F0E9DA" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/main.css?v=12" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome · Sumak Kawsay · Church of Good Living</title>
+  <meta name="description" content="Your subscription to the Sumak Kawsay mailing list is confirmed.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" href="/assets/images/logo-ink.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Serif+4:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/css/main.css?v=12">
   <style>
-    .welcome { max-width: var(--w-prose); margin: 0 auto; padding: var(--s-lg) var(--s-md); text-align: center; }
-    .welcome__logo { display: block; width: 120px; height: 120px; margin: 0 auto var(--s-md); }
-    .welcome__title { font-family: var(--font-display); font-weight: 500; font-size: var(--fs-2xl); line-height: 1.15; color: var(--aubergine); margin: 0; }
-    .welcome__block { border-top: 1px solid var(--rule); margin-top: var(--s-md); padding-top: var(--s-md); }
-    .welcome__heading { font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: var(--fs-xl); line-height: 1.2; color: var(--aubergine); margin: 0 0 var(--s-xs); }
-    .welcome__text { font-family: var(--font-body); font-size: var(--fs-base); line-height: 1.65; color: var(--ink-soft); margin: 0; }
-    .welcome__links { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s-sm) var(--s-md); border-top: 1px solid var(--rule); margin-top: var(--s-md); padding-top: var(--s-md); }
-    .welcome__links a { font-family: var(--font-body); font-size: var(--fs-base); color: var(--ochre-deep); text-underline-offset: 0.25em; padding: 0.4rem 0; }
-    .welcome__links a:hover { color: var(--aubergine); }
+    .welcome-logo { width: 120px; height: 120px; margin-bottom: var(--s-md); }
+    .welcome-links { display: flex; flex-wrap: wrap; gap: var(--s-sm) var(--s-lg); }
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <main class="welcome">
-    <img class="welcome__logo" src="/assets/images/logo-ink.png" alt="Sumak Kawsay" width="200" height="200" />
-    <h1 class="welcome__title"><span lang="it">Grazie</span> · <span lang="es">Gracias</span> · <span style="white-space:nowrap">Thank you</span></h1>
+  <header class="site-header" role="banner">
+    <div class="site-header__inner">
+      <a class="site-header__logo" href="/" aria-label="Sumak Kawsay, Home">
+        <img class="site-header__logo-mark" src="/assets/images/logo-bone.png" alt="" aria-hidden="true" width="200" height="200">
+        <span class="site-header__logo-text">
+          <span class="site-header__logo-name">Sumak Kawsay</span>
+          <span class="site-header__logo-sub">Church of Good Living</span>
+        </span>
+      </a>
+      <a class="primary-nav__lang-switch primary-nav__lang-switch--mobile" href="/es/" hreflang="es" lang="es" aria-label="Ir al sitio en español">ES</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <ul class="primary-nav__list" role="list">
+          <li class="primary-nav__item primary-nav__item--dropdown">
+            <button class="primary-nav__link primary-nav__dropdown-toggle" aria-expanded="false" aria-haspopup="true">The Foundation</button>
+            <ul class="primary-nav__dropdown" role="list">
+              <li><a class="primary-nav__dropdown-link" href="/statement-of-faith/">Statement of Faith</a></li>
+              <li><a class="primary-nav__dropdown-link" href="/art/">Art</a></li>
+              <li><a class="primary-nav__dropdown-link" href="/spirituality/">Spirituality</a></li>
+              <li><a class="primary-nav__dropdown-link" href="/ethics/">Ethics</a></li>
+            </ul>
+          </li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="/ceremonies/">Ceremonies</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="/community/">Community</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link" href="/contact/">Contact</a></li>
+          <li class="primary-nav__item"><a class="primary-nav__link primary-nav__link--cta" href="/support/">Support</a></li>
+          <li class="primary-nav__item primary-nav__item--lang"><a class="primary-nav__lang-switch" href="/es/" hreflang="es" lang="es" aria-label="Ir al sitio en español">ES</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-    <section class="welcome__block" lang="it">
-      <h2 class="welcome__heading">Sei ufficialmente iscritto</h2>
-      <p class="welcome__text">Ora fai parte della mailing list di Sumak Kawsay. Riceverai le notizie e gli inviti della nostra comunità. Puoi cancellarti quando vuoi.</p>
+  <main id="main-content">
+    <section class="paper-intro" aria-label="Welcome">
+      <img class="welcome-logo" src="/assets/images/logo-ink.png" alt="Sumak Kawsay" width="200" height="200">
+      <p class="paper-intro__eyebrow">Sumak Kawsay</p>
+      <h1 class="paper-intro__title"><span lang="it">Grazie</span> · <span lang="es">Gracias</span> · Thank you</h1>
     </section>
 
-    <section class="welcome__block" lang="es">
-      <h2 class="welcome__heading">Su suscripción está confirmada</h2>
-      <p class="welcome__text">Ya forma parte de la lista de correo de Sumak Kawsay. Recibirá las noticias y las invitaciones de nuestra comunidad. Puede darse de baja cuando quiera.</p>
+    <section class="page-section page-section--band" aria-label="Subscription confirmed">
+      <div class="page-section__inner">
+        <div class="follow-grid">
+          <article class="follow-block" lang="it">
+            <h2 class="follow-block__title">Sei ufficialmente iscritto</h2>
+            <p class="follow-block__body">Ora fai parte della mailing list di Sumak Kawsay. Riceverai le notizie e gli inviti della nostra comunità. Puoi cancellarti quando vuoi.</p>
+          </article>
+          <article class="follow-block" lang="es">
+            <h2 class="follow-block__title">Su suscripción está confirmada</h2>
+            <p class="follow-block__body">Ya forma parte de la lista de correo de Sumak Kawsay. Recibirá las noticias y las invitaciones de nuestra comunidad. Puede darse de baja cuando quiera.</p>
+          </article>
+          <article class="follow-block">
+            <h2 class="follow-block__title">You are officially subscribed</h2>
+            <p class="follow-block__body">You are now part of the Sumak Kawsay mailing list. You will receive news and invitations from our community. You can unsubscribe at any time.</p>
+          </article>
+        </div>
+        <p class="welcome-links" style="margin-top: var(--s-lg)">
+          <a class="follow-block__link" href="/">sumakawsay.org <span aria-hidden="true">→</span></a>
+          <a class="follow-block__link" href="https://t.me/sumakawsay" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">→</span></a>
+          <a class="follow-block__link" href="https://www.instagram.com/sumakawsayfoundation/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">→</span></a>
+        </p>
+      </div>
     </section>
-
-    <section class="welcome__block">
-      <h2 class="welcome__heading">You are officially subscribed</h2>
-      <p class="welcome__text">You are now part of the Sumak Kawsay mailing list. You will receive news and invitations from our community. You can unsubscribe at any time.</p>
-    </section>
-
-    <nav class="welcome__links" aria-label="Sumak Kawsay links">
-      <a href="https://sumakawsay.org/">sumakawsay.org</a>
-      <a href="https://t.me/sumakawsay" rel="noopener noreferrer">Telegram</a>
-      <a href="https://www.instagram.com/sumakawsayfoundation/" rel="noopener noreferrer">Instagram</a>
-    </nav>
   </main>
 
+  <footer class="site-footer" role="contentinfo">
+    <div class="site-footer__inner">
+      <img class="site-footer__mark" src="/assets/images/logo-ink.png" alt="Sumak Kawsay" loading="lazy" width="200" height="200">
+      <p class="site-footer__name">Sumak Kawsay</p>
+      <p class="site-footer__subname">Church of Good Living</p>
+      <div class="site-footer__rule" aria-hidden="true"></div>
+      <p class="site-footer__status">501(c)(3) non-profit public foundation · Member of <a href="https://sacredplantalliance.org" rel="noopener noreferrer" target="_blank">Sacred Plant Alliance</a></p>
+      <p class="site-footer__copyright">© 2026 Sumak Kawsay Foundation. All rights reserved. · <a href="/privacy/">Privacy Policy</a></p>
+      <p class="site-footer__credit">Created by <a href="https://fino.website/studio/" target="_blank" rel="noopener noreferrer">FINO Studio</a></p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js?v=2" defer></script>
 </body>
 </html>
